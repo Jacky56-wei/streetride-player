@@ -33,6 +33,7 @@
     var m = e.data;
     if (m.cmd === "load") load(m); else if (m.cmd === "search") search(m);
     else if (!ready) return;
+    else if (m.cmd === "rate") player.setPlaybackRate(m.rate);
     else if (m.cmd === "play") player.playVideo(); else if (m.cmd === "pause") player.pauseVideo();
     else if (m.cmd === "next") player.nextVideo(); else if (m.cmd === "prev") player.previousVideo();
   });
